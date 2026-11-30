@@ -432,7 +432,7 @@ let genCard = (addon) => {
     }).join("")
 
     let card = `
-    <div class="addonCard ${platformClasses} ${versionClasses} ${addon.type}TypeCard" id="${addon.name}Card">
+    <div class="addonCard ${platformClasses} ${versionClasses} ${addon.type}TypeCard" id="${addon.name}">
         <div class="addonCardHeader">
             <img src="${iconUrl}" alt="${addon.name} icon" class="addonIcon">
             <div class="addonSubheader">
@@ -458,7 +458,7 @@ let putCard = (addon, containerId) => {
 
 let genToolCard = (tool) => {
     let card = `
-    <div class="addonCard toolCard" id="${tool.name}Card">
+    <div class="addonCard toolCard" id="${tool.name}">
         <div class="addonCardHeader">
             <h3 class="addonTitle"><a href="${tool.link}">${tool.name}</a></h3>
         </div>

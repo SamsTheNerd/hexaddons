@@ -2,6 +2,8 @@ body{
     --slatedark: #221b32;
     --slatemid: #564661;
     --mediapink: #fecbe6;
+    --quenchedmid: #1374b7;
+    --quenchedlight: #6fe4d3;
     background: var(--slatedark);
     font-family: Helvetica, sans-serif;
     color: var(--mediapink);
@@ -235,6 +237,11 @@ select:hover {
     margin-bottom: 10%;
     display: flex;
     flex-direction: column;
+}
+
+.addonCard:target {
+    --top-color: var(--quenchedmid);
+    --bottom-color: var(--quenchedlight);
 }
 
 .addonCard.filterable{
